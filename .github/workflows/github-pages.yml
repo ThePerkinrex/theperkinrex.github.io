@@ -26,6 +26,9 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v7
+        with:
+          # static/ski is the ski trip planner, published under /ski/
+          submodules: true
 
       - name: Install Tola
         env:

@@ -1,0 +1,3 @@
+[submodule "static/ski"]
+	path = static/ski
+	url = https://github.com/ThePerkinrex/ski_trip_planner.git
